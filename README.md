@@ -2,13 +2,16 @@
 
 Senior SDET / test automation lead — Orange County, CA.
 
-I build test automation frameworks, and the apps, tooling, and training material that go around them. Currently writing a free Playwright course in Azerbaijani and English.
+I build test automation frameworks in C#, TypeScript and Python, and the apps, tooling, and training material that go around them. I teach two free courses in Azerbaijani and English, each with video lessons: [Playwright](https://rufatmalikov.com/en/course/) and [Python for SDETs](https://rufatmalikov.com/en/python-sdet/).
 
 🌐 [rufatmalikov.com](https://rufatmalikov.com) · 💼 [LinkedIn](https://www.linkedin.com/in/rufat-malikov-295aab22/) · ✉️ rufatmalikov22@gmail.com
 
 ---
 
 ## Featured work
+
+**[BrauzerLab](https://brauzerlab.rufatmalikov.com/en/)** — Interactive Playwright practice in the browser: 50 hands-on missions in 7 modules, checked by a browser-side validation engine. Azerbaijani and English.
+`TypeScript · Playwright`
 
 **[TestMarket Lab](https://github.com/TesterBaku/testmarket-lab)** — Training e-commerce + admin app built as a practice target for the Playwright course. Real auth, cart, and admin flows, seeded with the edge cases testers actually need to automate against.
 `Node · EJS · Playwright`
@@ -29,20 +32,12 @@ I build test automation frameworks, and the apps, tooling, and training material
 
 ## Reference frameworks
 
-Clean, minimal implementations I keep around as teaching references and starting points.
-
-| Repo | What it shows |
-|---|---|
-| [RestAssuredAPIFrameSimple](https://github.com/TesterBaku/RestAssuredAPIFrameSimple) | API framework — Java, RestAssured, Maven, TestNG, data-driven |
-| [POMFramework](https://github.com/TesterBaku/POMFramework) | Page Object Model reference for Selenium in Java |
-| [AppiumBasics](https://github.com/TesterBaku/AppiumBasics) | Android UI automation — Appium, Java, TestNG |
-| [BDDUIJavaFramework](https://github.com/TesterBaku/BDDUIJavaFramework) | BDD UI framework — Cucumber + Selenium |
-| [PythonSeleniumMaterial](https://github.com/TesterBaku/PythonSeleniumMaterial) | Selenium patterns in Python |
+**[AppiumBasics](https://github.com/TesterBaku/AppiumBasics)** — Android UI automation with Appium, Java and TestNG.
 
 ---
 
 ## Stack
 
 **Testing** Playwright · Selenium · Appium · RestAssured · TestNG · JUnit · Cucumber
-**Languages** TypeScript · Java · Python
+**Languages** C# · TypeScript · Java · Python
 **Building with** Next.js · Astro · Node · Maven · Docker
